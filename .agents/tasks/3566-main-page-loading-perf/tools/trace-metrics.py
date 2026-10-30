@@ -21,6 +21,8 @@ import json
 import sys
 
 
+import utils.transport
+import utils.session
 def analyze(path):
     with open(path) as f:
         events = json.load(f)["traceEvents"]
